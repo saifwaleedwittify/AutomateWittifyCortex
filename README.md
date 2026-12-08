@@ -1,0 +1,2 @@
+# AutomateWittifyCortex
+Wittify scripts
